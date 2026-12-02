@@ -40,4 +40,4 @@ If you find something that could be improved, feel free to open an issue or subm
 
 ## License
 
-No license has been specified yet.
+This project is released into the public domain under The Unlicense.
