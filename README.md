@@ -24,6 +24,14 @@ Built with **Kotlin** and **Jetpack Compose**.
 3. Let Gradle sync.
 4. Build and run the app on an Android device or emulator.
 
+## Screenshots
+
+### Main Screen
+![Main Screen](screenshots/main.jpg)
+
+### Settings
+![Settings](screenshots/settings.jpg)
+
 ## Contributing
 
 This project is open to feedback, bug reports, and improvement suggestions.
